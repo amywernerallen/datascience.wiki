@@ -14,3 +14,7 @@ What follows are some musings on data science. This is a work in progress!
 * [Data Science is Sexy](https://www.import.io/post/why-data-scientist-is-being-called-the-sexiest-job-of-the-21st-century/) | no explanation needed
 * [Succeeding with Data Science](http://blogs.worldbank.org/opendata/will-your-project-fail-without-data-scientist) | how data scientists contribute to projects
 
+
+#### Conferences
+* [Women in Data Science](http://www.widsconference.org/)
+
