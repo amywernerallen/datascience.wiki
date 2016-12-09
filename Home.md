@@ -9,8 +9,8 @@ What follows are some musings on data science. This is a work in progress!
 
 
 #### Links to Interesting Articles
-* ["What Data Scientists Do All Day"](http://www.wsj.com/articles/what-data-scientists-do-all-day-at-work-1457921541) | an interview with a data scientist from GE
-* ["Data Science Transforming Healthcare"](https://www.oreilly.com/ideas/how-data-science-is-transforming-health-care) | applying data science to the health care industry
-* ["Data Science is Sexy"](https://www.import.io/post/why-data-scientist-is-being-called-the-sexiest-job-of-the-21st-century/) | no explanation needed
-* ["Succeeding with Data Science"](http://blogs.worldbank.org/opendata/will-your-project-fail-without-data-scientist) | how data scientists contribute to projects
+* [What Data Scientists Do All Day](http://www.wsj.com/articles/what-data-scientists-do-all-day-at-work-1457921541) | an interview with a data scientist from GE
+* [Data Science Transforming Healthcare](https://www.oreilly.com/ideas/how-data-science-is-transforming-health-care) | applying data science to the health care industry
+* [Data Science is Sexy](https://www.import.io/post/why-data-scientist-is-being-called-the-sexiest-job-of-the-21st-century/) | no explanation needed
+* [Succeeding with Data Science](http://blogs.worldbank.org/opendata/will-your-project-fail-without-data-scientist) | how data scientists contribute to projects
 
