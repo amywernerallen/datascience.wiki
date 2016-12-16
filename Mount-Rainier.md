@@ -1,6 +1,6 @@
 ### Because I am obsessed
 
-It's a well-known fact to most acquaintances in Seattle that I am indeed in love with **Mount Rainier**. To this end, I decided to do a small analytics project dedicated to him.
+It's a well-known fact to most acquaintances in Seattle that I am indeed madly in love with **Mount Rainier**. To this end, I decided to do a small analytics project dedicated to him.
 
 #### Is the mountain out?
 
@@ -13,5 +13,7 @@ Yes, your friends are planning a trip to Seattle, and they *must* see Mount Rain
 Next, I took the average of each of day (either a 1 or -1) per month. The output is visualized below. The idea here is that, if the average for a particular month is 1, then you'd expect to see Mount Rainier *every day* of that month. If the average is -1, then you'd *never* expect to see Mount Rainier during that month. An average of 0 would be fifty-fifty. 
 
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/chance_by_month.jpeg", width = 800>
+
+So we can see here that October is a terrible month, whereas July is **great** for spotting the mountain. 
 
 
