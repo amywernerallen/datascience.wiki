@@ -16,4 +16,8 @@ Next, I took the average of each of day (either a 1 or -1) per month. The output
 
 So we can see here that October is a terrible month, whereas July is **great** for spotting the mountain. 
 
-
+| Season        | Average       |
+| ------------- |-------------:| 
+| Spring        | -0.0196  |
+| Summer     | -0.0326     |
+| Fall | -0.396      | 
