@@ -14,10 +14,11 @@ Next, I took the average of each of day (either a 1 or -1) per month. The output
 
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/chance_by_month.jpeg", width = 800>
 
-So we can see here that October is a terrible month, whereas July is **great** for spotting the mountain. 
+So we can see here that October is a terrible month, whereas July is **great** for spotting the mountain. If we look by season, we can see that summer and spring are the best options, with winter being not great and fall being even worse (note here that there is significant data missing for summer 2015):
 
 | Season        | Average       |
 | ------------- |-------------:| 
 | Spring        | -0.0196  |
 | Summer     | -0.0326     |
-| Fall | -0.396      | 
+| Fall | -0.3968      | 
+| Winter | -0.1409     | 
