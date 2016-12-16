@@ -10,6 +10,10 @@ There is a [twitter feed](https://twitter.com/IsMtRainierOut) that can answer th
 
 Yes, your friends are planning a trip to Seattle, and they *must* see Mount Rainier! What month should they head out west? For this question, I marked each time that the mountain was out with a 1, and each time the mountain was not out with a -1. Some days, the mountain was not out in the morning, but came out later in the day. So any day that had any indication of the mountain being out (even if he was away at some point) counts. 
 
+Here is what that looks like:
+
+<img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/mountain_out.jpeg">
+
 Next, I took the average of each of day (either a 1 or -1) per month. The output is visualized below. The idea here is that, if the average for a particular month is 1, then you'd expect to see Mount Rainier *every day* of that month. If the average is -1, then you'd *never* expect to see Mount Rainier during that month. An average of 0 would be fifty-fifty. 
 
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/chance_by_month.jpeg", width = 800>
