@@ -30,4 +30,5 @@ So we can see here that October is a terrible month, whereas July is **great** f
 #### Visitors at Mount Rainier
 
 Who visits the mountain? For that information, I drew data from the [National Park Service](https://irma.nps.gov/Stats/Reports/Park/MORA). Here is a simple bar chart of visitor stats by year:
+
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/visitors.jpeg", width = 800>
