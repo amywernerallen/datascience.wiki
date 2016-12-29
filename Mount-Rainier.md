@@ -32,3 +32,7 @@ So we can see here that October is a terrible month, whereas July is **great** f
 Who visits the mountain? For that information, I drew data from the [National Park Service](https://irma.nps.gov/Stats/Reports/Park/MORA). Here is a simple bar chart of visitor stats by year:
 
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/visitors.jpeg", width = 800>
+
+There is also **traffic reporting** for the number of vehicles that enter the various park entrances. I took a look at the total number of vehicles entering the park each month, averaged over the past eleven years. Here is what the visitor stats look like:
+
+<img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/visitors_monthly.jpeg", width = 800>
