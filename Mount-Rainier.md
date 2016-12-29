@@ -33,4 +33,4 @@ Who visits the mountain? For that information, I drew data from the [National Pa
 
 <img src = "https://github.com/amywernerallen/datascience/blob/master/MountRainier/visitors_monthly.jpeg", width = 800>
 
-Unsurprisingly, the park gets the most traffic during summer months. 
+Unsurprisingly, the park gets the most traffic during summer months, June through September. 
