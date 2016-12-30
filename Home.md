@@ -2,7 +2,7 @@
 
 ![Kitties](https://tuxthedappergent.files.wordpress.com/2014/03/tumblr_n2g2zcha581qhy6c9o1_500.gif?w=350&h=200&crop=1)
 
-What follows are some musings on data science. This is a work in progress!
+What follows are some musings on data science. This is a work in progress...
 
 
 ***
