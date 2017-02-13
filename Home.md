@@ -20,4 +20,6 @@ What follows are some musings on data science. This is a work in progress...
 * Hypothesis testing:
  * Data is normal and you know the mean and variance: [z-test](http://support.minitab.com/en-us/minitab/17/topic-library/basic-statistics-and-graphs/hypothesis-tests/tests-of-means/what-is-a-z-test/)
  * Data is normal and you know the mean: [t-test](http://www.differencebetween.net/miscellaneous/difference-between-z-test-and-t-test/)
+ * Comparing counts with a large data set: [chi-squared test](http://ccnmtl.columbia.edu/projects/qmss/the_chisquare_test/about_the_chisquare_test.html)
+ * Comparing counts with a small data set: [fisher's exact test](https://en.wikipedia.org/wiki/Fisher's_exact_test)
 * I want to compare two distributions: [K-S Test](https://daithiocrualaoich.github.io/kolmogorov_smirnov/)
