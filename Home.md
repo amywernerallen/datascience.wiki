@@ -17,4 +17,7 @@ What follows are some musings on data science. This is a work in progress...
 
 
 #### Statistics Refreshers
+* Hypothesis testing:
+ * Data is normal and you know the mean and variance: [z-test](http://support.minitab.com/en-us/minitab/17/topic-library/basic-statistics-and-graphs/hypothesis-tests/tests-of-means/what-is-a-z-test/)
+ * Data is normal and you know the mean: [t-test](http://www.differencebetween.net/miscellaneous/difference-between-z-test-and-t-test/)
 * I want to compare two distributions: [K-S Test](https://daithiocrualaoich.github.io/kolmogorov_smirnov/)
