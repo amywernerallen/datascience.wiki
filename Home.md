@@ -16,6 +16,5 @@ What follows are some musings on data science. This is a work in progress...
 * [Succeeding with Data Science](http://blogs.worldbank.org/opendata/will-your-project-fail-without-data-scientist) | How data scientists contribute to projects
 
 
-#### Conferences
-* [Women in Data Science](http://www.widsconference.org/)
-
+#### Statistics Refreshers
+* I want to compare two distributions: [K-S Test](https://daithiocrualaoich.github.io/kolmogorov_smirnov/)
