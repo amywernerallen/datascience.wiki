@@ -7,7 +7,7 @@ What follows are some musings on data science. This is a work in progress...
 
 ***
 #### A Few Pages for Fun
-* [Mount Rainier](http://www.github.com/amywernerallen/datascience/Mount-Rainier) | Nothing beats this mountain of mine!
+* [Mount Rainier](https://github.com/amywernerallen/datascience/wiki/Mount-Rainier) | Nothing beats this mountain of mine!
 
 #### Links to Interesting Articles
 * [What Data Scientists Do All Day](http://www.wsj.com/articles/what-data-scientists-do-all-day-at-work-1457921541) | An interview with a data scientist from GE
